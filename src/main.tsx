@@ -1,8 +1,6 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import '@fontsource-variable/bricolage-grotesque';
-import '@fontsource-variable/instrument-sans';
-import './styles/tokens.scss';
+import '@fontsource-variable/inter-tight';
 import './styles/app.scss';
 import { App } from './App';
 
