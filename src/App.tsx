@@ -152,10 +152,6 @@ export function App() {
           <h2>
             Let’s build something <b>that scales</b>
           </h2>
-          <p>
-            Open to frontend and design system roles. Based in {profile.location}, working hybrid or
-            remote.
-          </p>
           <div className="actions">
             <a className="btn light" href={`mailto:${profile.email}`}>
               {profile.email}
