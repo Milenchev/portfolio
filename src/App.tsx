@@ -34,13 +34,10 @@ export function App() {
 
         <section id="work">
           <h2>Selected work at PROS</h2>
-          {work.map((item) => (
-            <article key={item.title} className="case">
-              <div>
-                <h3>{item.title}</h3>
-                <p>{item.summary}</p>
-              </div>
-              <div>
+          {work.map((item) => {
+            const image = 'image' in item ? item.image : undefined;
+            const details = (
+              <>
                 <ul>
                   {item.did.map((line) => (
                     <li key={line}>{line}</li>
@@ -51,14 +48,29 @@ export function App() {
                     <li key={tool}>{tool}</li>
                   ))}
                 </ul>
-              </div>
-              {'image' in item && item.image && (
+              </>
+            );
+            return image ? (
+              <article key={item.title} className="case with-image">
+                <div>
+                  <h3>{item.title}</h3>
+                  <p>{item.summary}</p>
+                  {details}
+                </div>
                 <figure className="case-image">
-                  <img src={item.image.src} alt={item.image.alt} width={item.image.width} height={item.image.height} loading="lazy" />
+                  <img src={image.src} alt={image.alt} width={image.width} height={image.height} loading="lazy" />
                 </figure>
-              )}
-            </article>
-          ))}
+              </article>
+            ) : (
+              <article key={item.title} className="case">
+                <div>
+                  <h3>{item.title}</h3>
+                  <p>{item.summary}</p>
+                </div>
+                <div>{details}</div>
+              </article>
+            );
+          })}
         </section>
 
         <Migration />
