@@ -20,7 +20,7 @@ export const work = [
       'Publish releases and help bring components into products',
     ],
     stack: ['React', 'TypeScript', 'SCSS', 'Mantine', 'Storybook'],
-    image: { src: '/atlas.webp', alt: 'Atlas design system documentation: typography, base colours and error state guidelines', width: 1100, height: 553 },
+    image: { src: 'https://raw.githubusercontent.com/Milenchev/portfolio/main/public/atlas.webp', alt: 'Atlas design system documentation: typography, base colours and error state guidelines', width: 1100, height: 553 },
   },
   {
     title: 'Pillar: looking after a library used by 7+ applications',
@@ -32,7 +32,7 @@ export const work = [
       'Reviewed and merged pull requests, kept Figma variables and code in step',
     ],
     stack: ['React', 'TypeScript', 'SCSS', 'Storybook', 'Figma'],
-    image: { src: '/pillar.webp', alt: 'Pillar design system documentation: input fields, button links and progress indicator guidelines', width: 1024, height: 665 },
+    image: { src: 'https://raw.githubusercontent.com/Milenchev/portfolio/main/public/pillar.webp', alt: 'Pillar design system documentation: input fields, button links and progress indicator guidelines', width: 1024, height: 665 },
   },
   {
     title: 'Moving new and legacy products to the new design',
