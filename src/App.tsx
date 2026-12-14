@@ -47,7 +47,7 @@ export function App() {
               </a>
             </div>
           </div>
-          <img className="portrait" src={profile.photo} alt={profile.name} width={760} height={635} />
+          <img className="portrait" src={profile.photo} alt={profile.name} width={897} height={749} />
         </section>
 
         <ul className="stack-strip" aria-label="Tools I work with">
