@@ -1,4 +1,4 @@
-const asset = (name: string) => `https://raw.githubusercontent.com/Milenchev/portfolio/main/public/${name}`;
+const asset = (name: string) => `/${name}`;
 
 export const profile = {
   name: 'Georgi Milenchev',
